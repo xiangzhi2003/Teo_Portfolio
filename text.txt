@@ -1,0 +1,29 @@
+@workspace Using `Black and White Simple CV Resume.pdf` in this workspace as the source of truth, build a minimalist editorial portfolio website using ONLY plain HTML, CSS, and vanilla JavaScript (no frameworks, no Node/build tools, no external icon libraries).
+
+### Architecture & Files to Create
+- `index.html` — Semantic landmarks (`header`, `main`, `section`, `footer`), accessible focus states, and clean anchors (`#clips`, `#experience`, `#campaigns`, `#capabilities`, `#contact`).
+- `css/tokens.css` — CSS custom properties (`:root`) in a neutral Slate/Gray editorial palette with one restrained accent, off-white paper surface, crisp ink contrast, and `@media print` rules that hide nav/filters and format a clean CV sheet.
+- `css/layout.css` — Split hero + proof strip, filterable tear-sheet card grid, two-track newsroom comparison, and mobile-first spacing (`375px` to `1440px`).
+- `js/data.js` — Structured data module seeded with Teo Hui Xin's exact resume facts (do not invent extra employers, degrees, or awards). Include placeholder clip slots with `url: ""` so links can be added later.
+- `js/render.js` — Pure DOM rendering functions for clips, experience, campaigns, skills, languages, and education.
+- `js/main.js` — Category + language (`All`, `ZH`, `EN`, `BM`) filtering, one-click copy buttons for email/phone with live status feedback, image `onerror` fallback to `HX` monogram, and a `mailto:` inquiry composer.
+
+### Grounded Resume Data to Seed in `js/data.js`
+- Name: Teo Hui Xin | Phone: `0149894863` | Email: `xhuit08@gmail.com`
+- Drive Archive: `https://drive.google.com/drive/u/0/folders/1CPBHF8WIjPM16mE4t9AYARRrp590VET6`
+- Education: Bachelor of Arts in Chinese Language & Literature, Universiti Putra Malaysia (CGPA 3.50/4.00)
+- Languages: Chinese, English, Malay
+- Profile: Final-year Chinese Language undergraduate at UPM with newsroom and digital media experience across Sin Chew Daily and YesBoss; Mandarin-first copywriting with EN/BM-to-Mandarin adaptation, short-form video, and social visuals.
+- Experience:
+  1. YesBoss (Attitude Entertainment) — Reporter & Digital Content Creator (Oct 2026–Present): on-site entertainment coverage/interviews, trending topics & press rewrites, Canva carousels/graphics, CapCut short-form vertical videos.
+  2. Sin Chew Daily — Journalism Intern (Reporter) (Mar 2026–Aug 2026): Politics, Metro/Community, Breaking News, and Entertainment desks; tight deadlines; EN/Malay-to-Mandarin translation/adaptation; fact-checking & media kits.
+- Selected Campaigns:
+  1. Executive of Publicity and Design Department (Nov 2024–Nov 2025)
+  2. Event Emcee (Oct 2024–Jan 2025, 200+ attendees)
+  3. Escape Room Organizer (Oct 2024–Jan 2025, 100+ participants)
+- Skills & Tools: Content & PR; Design & Video (CapCut, Canva); Tools & Operations (Microsoft Office, cross-team coordination, live event flow management, KOL & stakeholder communication).
+
+### Visual & Verification Notes
+- Reference `assets/avatar.jpg` for her portrait (if missing in WSL, add a short comment/command showing how to extract page 1's image and keep the `HX` fallback active).
+- Show a subtle "Pending link" pill on clip cards whose `url` is empty; enable external links when populated.
+- After generating files, double-check against `Black and White Simple CV Resume.pdf` for any date/spelling discrepancies and ensure zero console errors.
